@@ -97,16 +97,3 @@ Naveen   Maheswaran | d22124491@mytudublin.ie | Sprint 13 | 18/12/2023 | 24/12/2
 </body>
 
 </html>
-Scrum master	Email	Sprint	Start date	End date
-Sean McCrossan	[d22124413@mytudublin.ie](mailto:d22124413@mytudublin.ie)	Sprint 2	02/10/2023	08/10/2023
-Naveen Maheswaran	d22124491@mytudublin.ie	Sprint 3	09/10/2023	15/10/2023
-Oluwatobi Omole	d22125039@mytudublin.ie	Sprint 4	16/10/2023	22/10/2023
-Nikodem Adamski	c18415776@mytudublin.ie	Sprint 5	23/10/2023	29/10/2023
-Umama Sumlin Tasnuva	d22124465@mytudublin.ie	Sprint 6	30/10/2023	05/11/2023
-Sean McCrossan	[d22124413@mytudublin.ie](mailto:d22124413@mytudublin.ie)	Sprint 7	06/11/2023	12/11/2023
-Naveen Maheswaran	d22124491@mytudublin.ie	Sprint 8	13/11/2023	19/11/2023
-Oluwatobi Omole	d22125039@mytudublin.ie	Sprint 9	20/11/2023	26/11/2023
-Nikodem Adamski	c18415776@mytudublin.ie	Sprint 10	27/11/2023	03/12/2023
-Umama Sumlin Tasnuva	d22124465@mytudublin.ie	Sprint 11	04/12/2023	10/12/2023
-Sean McCrossan	[d22124413@mytudublin.ie](mailto:d22124413@mytudublin.ie)	Sprint 12	11/12/2023	17/12/2023
-Naveen Maheswaran	d22124491@mytudublin.ie	Sprint 13	18/12/2023	24/12/2023
